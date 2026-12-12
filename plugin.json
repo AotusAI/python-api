@@ -1,0 +1,32 @@
+{
+  "name": "python-api",
+  "version": "1.0.0",
+  "description": "FastAPI and Django API design and test patterns.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "skills": "skills",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "Python",
+      "APIs"
+    ],
+    "icon": "icon.svg"
+  },
+  "homepage": "https://github.com/AotusAI/python-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/python-api.git"
+  }
+}
