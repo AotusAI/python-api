@@ -1,6 +1,6 @@
 {
   "name": "python-api",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "FastAPI and Django API design and test patterns.",
   "author": {
     "name": "Aotus"
@@ -14,9 +14,9 @@
       "cli"
     ],
     "minVersions": {
-      "ide": "1.3.10",
-      "agent": "1.1.8",
-      "cli": "1.1.10"
+      "ide": "1.0.0",
+      "agent": "1.0.0",
+      "cli": "1.0.0"
     },
     "categories": [
       "Python",
