@@ -1,6 +1,6 @@
 {
   "name": "python-api",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "FastAPI and Django API design and test patterns.",
   "author": {
     "name": "Aotus"
